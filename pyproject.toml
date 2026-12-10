@@ -1,0 +1,18 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stay-cable-flux"
+version = "0.1.0"
+description = "Stay-cable magneto-elastic tension degradation micro-batch alignment engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+stay-cable-flux = "stay_cable_flux.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

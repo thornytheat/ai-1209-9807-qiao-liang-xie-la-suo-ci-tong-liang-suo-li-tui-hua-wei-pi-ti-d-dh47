@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "18426:8080"
+    environment:
+      PYTHONPATH: /app/src
+      STAY_CABLE_DB_PATH: /tmp/stay_cable_flux.sqlite3
+    restart: unless-stopped
